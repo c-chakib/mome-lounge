@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Môme Lounge — Café &amp; Brunch Parisien · Ariana, Tunisie</title>
+  <meta name="description" content="Môme Lounge sur la Route X2, Ariana, Tunisie. Café de spécialité, brunch Le Parisien, ambiance rotin & mur végétal, vrais avis Google et réservations WhatsApp." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <!-- Open Graph & Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Môme Lounge — Café &amp; Brunch Parisien · Ariana, Tunisie" />
+  <meta property="og:description" content="Brunch Le Parisien, café de spécialité, terrasse à damier et vrais avis Google sur la Route X2, Ariana. Ouvert tous les jours 08h00 – 23h00." />
+  <meta property="og:image" content="./assets/hero-lounge.jpg" />
+  <meta property="og:locale" content="fr_TN" />
+  <meta property="og:locale:alternate" content="ar_TN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts: Fraunces (Editorial Serif) + Plus Jakarta Sans (Body) + Cairo (Tunisian Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Structured Data (Verified Business Details) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "Môme Lounge",
+      "servesCuisine": ["French", "Brunch", "Coffee", "Tunisian"],
+      "priceRange": "30-40 TND",
+      "telephone": "+21629353370",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Route X2",
+        "addressLocality": "Ariana",
+        "addressCountry": "TN"
+      },
+      "openingHours": "Mo-Su 08:00-23:00",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "3.9",
+        "reviewCount": "294"
+      },
+      "sameAs": [
+        "https://www.facebook.com/lamomelounge/",
+        "https://www.instagram.com/mome_lounge",
+        "https://maps.app.goo.gl/GSgE6oaEJtcznHiy9"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Aller au contenu principal</a>
+
+  <!-- Top Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Architectural Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Môme Lounge">
+        <span class="brand-main">Môme</span>
+        <span class="brand-sub" data-i18n="brandSub">LOUNGE · ARIANA</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#experience" data-nav="experience" data-i18n="navAtmosphere">L'Ambiance</a>
+        <a href="#menu" data-nav="menu" data-i18n="navMenu">La Carte</a>
+        <a href="#reviews" data-nav="reviews" data-i18n="navReviews">Vrais Avis</a>
+        <a href="#roast" data-nav="roast" data-i18n="navRoast">Les 1★</a>
+        <a href="#contact" data-nav="contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Language Switcher: FR (main) | تونسي (Tunisian Arabic) | EN (last) -->
+        <div class="lang-switcher" role="group" aria-label="Choix de la langue">
+          <button class="lang-btn active" data-lang="fr" type="button" aria-pressed="true">FR</button>
+          <button class="lang-btn" data-lang="tn" type="button" aria-pressed="false">تونسي</button>
+          <button class="lang-btn" data-lang="en" type="button" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="navReserve">Réserver</a>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="lang-switcher mobile-lang-switcher" role="group" aria-label="Choix de la langue">
+        <button class="lang-btn active" data-lang="fr" type="button" aria-pressed="true">FR · Français</button>
+        <button class="lang-btn" data-lang="tn" type="button" aria-pressed="false">تونسي</button>
+        <button class="lang-btn" data-lang="en" type="button" aria-pressed="false">EN</button>
+      </div>
+      <a href="#experience" class="drawer-link" data-i18n="navAtmosphere">L'Ambiance</a>
+      <a href="#menu" class="drawer-link" data-i18n="navMenu">La Carte</a>
+      <a href="#reviews" class="drawer-link" data-i18n="navReviews">Vrais Avis</a>
+      <a href="#roast" class="drawer-link" data-i18n="navRoast">Les 1★</a>
+      <a href="#contact" class="drawer-link" data-i18n="navContact">Contact</a>
+      <div class="drawer-cta-row">
+        <a href="#contact" class="btn btn-primary" style="flex:1;" data-i18n="navReserve">Réserver</a>
+        <a href="tel:+21629353370" class="btn btn-outline" style="flex:1;" dir="ltr">+216 29 353 370</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Asymmetric Left-Aligned Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-meta-row">
+            <span class="kicker" data-i18n="heroEyebrow">ROUTE X2 · ARIANA, TUNISIE · R5W6+89</span>
+            <span class="live-status" id="liveStatusPill">
+              <span class="status-square"></span>
+              <span id="liveStatusText">Ouvert · 08h–23h</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title" data-i18n-html="heroTitle">
+            Brunch Parisien,<br />
+            <em>Âme Tunisienne.</em>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n-html="heroSubtitle">
+            Café de spécialité, généreux brunch <strong>Le Parisien</strong>, suspensions en rotin et terrasse à damier noir &amp; blanc — pour vos matins calmes et vos espressos tardifs.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary btn-lg" data-i18n="heroCtaMenu">Découvrir la Carte</a>
+            <a href="#roast" class="btn btn-outline btn-lg" data-i18n="heroCtaRoast">Lire les 1★ &amp; Nos Réponses</a>
+          </div>
+
+          <div class="hero-rating-strip">
+            <span class="rating-score">3.9 / 5</span>
+            <span class="rating-sep" aria-hidden="true">/</span>
+            <span class="rating-note" data-i18n="heroRatingNote">294 vrais avis Google (on a gardé les mauvais aussi)</span>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <button type="button" class="image-frame gallery-trigger" data-gallery-index="0" aria-label="Agrandir la photo du salon">
+            <img src="./assets/hero-lounge.jpg" alt="Intérieur Môme Lounge avec suspensions en rotin, mur végétal, bar en marbre et latte art" />
+          </button>
+          <figcaption class="figure-caption">
+            <span class="caption-left"><strong>01 —</strong> <span data-i18n="heroCaption">Salon intérieur, bar espresso en marbre &amp; mur végétal, Route X2.</span></span>
+            <button type="button" class="caption-zoom gallery-trigger" data-gallery-index="0" data-i18n="zoomBtn">Agrandir ↗</button>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Architectural 1px-bordered Facts Grid -->
+      <div class="facts-bar">
+        <div class="container facts-grid">
+          <div class="fact-item">
+            <span class="kicker" data-i18n="factHoursLabel">HORAIRES</span>
+            <span class="fact-value" data-i18n="factHoursVal">Tous les jours · 08h00 – 23h00</span>
+          </div>
+          <div class="fact-item">
+            <span class="kicker" data-i18n="factPriceLabel">BUDGET MOYEN</span>
+            <span class="fact-value" data-i18n="factPriceVal">30 – 40 DT / personne</span>
+          </div>
+          <div class="fact-item">
+            <span class="kicker" data-i18n="factZonesLabel">ESPACES</span>
+            <span class="fact-value" data-i18n="factZonesVal">Fumeur &amp; Non-Fumeur</span>
+          </div>
+          <div class="fact-item">
+            <span class="kicker" data-i18n="factPhoneLabel">LIGNE DIRECTE</span>
+            <a href="tel:+21629353370" class="fact-value fact-link" dir="ltr">+216 29 353 370</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Atmosphere & Editorial Lookbook Section -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <div class="section-header editorial-header">
+          <div>
+            <span class="kicker" data-i18n="expEyebrow">01 / L'ESPACE &amp; L'AMBIANCE</span>
+            <h2 class="section-title" data-i18n-html="expTitle">Pensé pour savourer,<br /><em>pas pour courir.</em></h2>
+          </div>
+          <p class="section-lead" data-i18n="expLead">
+            Quittez le rythme de la Route X2 et entrez dans un décor mêlant élégance parisienne noir mat, suspensions en rotin doré, mur végétal du sol au plafond et terrasse à damier. Idéal pour un café au calme comme pour un brunch XXL entre amis.
+          </p>
+        </div>
+
+        <!-- 3-Photo Editorial Triptych (02, 03, 04) -->
+        <div class="editorial-triptych">
+          <figure class="editorial-photo-card">
+            <button type="button" class="image-frame gallery-trigger" data-gallery-index="1" aria-label="Agrandir Le Brunch Parisien">
+              <img src="./assets/brunch-spread.jpg" alt="Brunch Le Parisien avec croissants, pancakes, charcuterie, omelette et lattes" loading="lazy" />
+            </button>
+            <figcaption class="photo-meta">
+              <div class="photo-meta-top">
+                <span class="kicker accent-text" data-i18n="bento1Badge">02 · SIGNATURE MAISON</span>
+                <button type="button" class="caption-zoom gallery-trigger" data-gallery-index="1" data-i18n="zoomBtn">Agrandir ↗</button>
+              </div>
+              <h3 data-i18n="bento1Title">Le Brunch Parisien</h3>
+              <p data-i18n="bento1Desc">Planches en bois généreuses : charcuterie roulée, fromages, croissants chauds, pancakes moelleux, champignons sautés, œufs, bol yaourt granola et cafés latte.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="editorial-photo-card">
+            <button type="button" class="image-frame gallery-trigger" data-gallery-index="2" aria-label="Agrandir Le Patio à Damier">
+              <img src="./assets/terrace-patio.jpg" alt="Terrasse extérieure Môme Lounge à damier noir et blanc avec parasols noirs" loading="lazy" />
+            </button>
+            <figcaption class="photo-meta">
+              <div class="photo-meta-top">
+                <span class="kicker accent-text" data-i18n="bento2Badge">03 · TERRASSE EXTÉRIEURE</span>
+                <button type="button" class="caption-zoom gallery-trigger" data-gallery-index="2" data-i18n="zoomBtn">Agrandir ↗</button>
+              </div>
+              <h3 data-i18n="bento2Title">Le Patio à Damier</h3>
+              <p data-i18n="bento2Desc">Façade blanche épurée, parasols noir mat, verdure apaisante et espaces séparés fumeur &amp; non-fumeur.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="editorial-photo-card">
+            <button type="button" class="image-frame gallery-trigger" data-gallery-index="3" aria-label="Agrandir Viennoiseries & Douceurs">
+              <img src="./assets/pastries-table.jpg" alt="Croissants dorés, pancakes au sirop d'érable et bol yaourt granola sur table en bois" loading="lazy" />
+            </button>
+            <figcaption class="photo-meta">
+              <div class="photo-meta-top">
+                <span class="kicker accent-text" data-i18n="bento4Badge">04 · DOUCEURS DU MATIN</span>
+                <button type="button" class="caption-zoom gallery-trigger" data-gallery-index="3" data-i18n="zoomBtn">Agrandir ↗</button>
+              </div>
+              <h3 data-i18n="bento4Title">Viennoiseries, Pancakes &amp; Granola</h3>
+              <p data-i18n="bento4Desc">Croissants feuilletés, pancakes aériens et bols gourmands servis sur nos céramiques sauge et ardoise.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Numbered Architectural Highlights (Zero icons/circles) -->
+        <div class="highlights-strip">
+          <div class="highlight-cell">
+            <span class="cell-num">01</span>
+            <h4 data-i18n="hl1Title">Bar Espresso en Marbre</h4>
+            <p data-i18n="hl1Desc">Espressos équilibrés, lattes veloutés avec latte art et smoothies frais préparés à la minute.</p>
+          </div>
+          <div class="highlight-cell">
+            <span class="cell-num">02</span>
+            <h4 data-i18n="hl2Title">Calme &amp; Convivial</h4>
+            <p data-i18n="hl2Desc">Noté « Calme, facile de discuter » par nos clients — parfait pour vos rendez-vous et matinées détente.</p>
+          </div>
+          <div class="highlight-cell">
+            <span class="cell-num">03</span>
+            <h4 data-i18n="hl3Title">Portions Généreuses</h4>
+            <p data-i18n="hl3Desc">L'un de nos points les plus cités sur Google Maps : venez avec un bon appétit, vous repartirez comblé.</p>
+          </div>
+          <div class="highlight-cell">
+            <span class="cell-num">04</span>
+            <h4 data-i18n="hl4Title">Conseil Paiement Honnête</h4>
+            <p data-i18n="hl4Desc">Gardez un peu d'espèces sur vous — notre TPE aime parfois prendre sa pause café sans prévenir !</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section section-bordered reveal" id="menu">
+      <div class="container">
+        <div class="section-header editorial-header">
+          <div>
+            <span class="kicker" data-i18n="menuEyebrow">02 / LA CARTE DU LOUNGE</span>
+            <h2 class="section-title" data-i18n-html="menuTitle">Des Croissants de 8h à <em>l'Espresso de 23h</em></h2>
+          </div>
+          <p class="section-lead" data-i18n-html="menuLead">
+            Un aperçu des plats et boissons les plus commandés chez Môme Lounge, issus de notre carte et des avis clients. Budget moyen : <strong>30–40 DT</strong> par personne.
+          </p>
+        </div>
+
+        <!-- Sharp Architectural Tabs (Including All) -->
+        <div class="menu-tabs" role="tablist" aria-label="Catégories de la carte">
+          <button class="menu-tab active" data-category="brunch" role="tab" aria-selected="true" data-i18n="tabBrunch">Brunch &amp; Petit-Déj</button>
+          <button class="menu-tab" data-category="coffee" role="tab" aria-selected="false" data-i18n="tabCoffee">Cafés &amp; Boissons</button>
+          <button class="menu-tab" data-category="mains" role="tab" aria-selected="false" data-i18n="tabMains">Plats &amp; Salé</button>
+          <button class="menu-tab" data-category="sweet" role="tab" aria-selected="false" data-i18n="tabSweet">Sucré &amp; Viennoiseries</button>
+          <button class="menu-tab" data-category="all" role="tab" aria-selected="false" data-i18n="tabAll">Toute la Carte</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+
+        <div class="menu-bottom-bar">
+          <div class="menu-footnote" data-i18n-html="menuFootnote">
+            <strong>NOTE :</strong> Les suggestions ci-dessus proviennent des informations publiques et des avis clients de Môme Lounge. Les tarifs du jour sont confirmés sur place — appelez le <a href="tel:+21629353370" dir="ltr">+216 29 353 370</a> pour réserver un brunch de groupe.
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="quickBookBrunchBtn" data-i18n="quickBookBrunch">Réserver le Brunch Le Parisien →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Positive Reviews Section -->
+    <section class="section section-bordered reveal" id="reviews">
+      <div class="container">
+        <div class="section-header editorial-header">
+          <div>
+            <span class="kicker" data-i18n="revEyebrow">03 / AVIS GOOGLE MAPS VÉRIFIÉS</span>
+            <h2 class="section-title" data-i18n-html="revTitle">Les Lettres d'Amour<br /><em>(Clients 4★ &amp; 5★)</em></h2>
+            <div style="margin-top:1.25rem;">
+              <a href="https://maps.app.goo.gl/GSgE6oaEJtcznHiy9" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="leaveReviewBtn">Laisser un avis Google ↗</a>
+            </div>
+          </div>
+
+          <div class="rating-breakdown-card">
+            <div class="rb-score">
+              <span class="rb-big">3.9</span>
+              <div>
+                <div class="rb-stars">★★★★☆</div>
+                <span class="kicker" data-i18n="rbCount">294 AVIS GOOGLE</span>
+              </div>
+            </div>
+            <div class="rb-bars">
+              <div class="rb-row"><span>5★</span><div class="rb-track"><div class="rb-fill" style="width:56%"></div></div><span class="rb-num">165</span></div>
+              <div class="rb-row"><span>4★</span><div class="rb-track"><div class="rb-fill" style="width:16%"></div></div><span class="rb-num">46</span></div>
+              <div class="rb-row"><span>3★</span><div class="rb-track"><div class="rb-fill" style="width:9%"></div></div><span class="rb-num">27</span></div>
+              <div class="rb-row"><span>2★</span><div class="rb-track"><div class="rb-fill" style="width:1.5%"></div></div><span class="rb-num">4</span></div>
+              <div class="rb-row"><span>1★</span><div class="rb-track"><div class="rb-fill rb-fill-accent" style="width:17.5%"></div></div><span class="rb-num">52</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="positiveReviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Bad Reviews + Sarcastic Replies Section -->
+    <section class="section section-bordered reveal" id="roast">
+      <div class="container">
+        <div class="roast-header">
+          <div class="roast-intro">
+            <span class="kicker accent-text" data-i18n="roastEyebrow">04 / TRANSPARENCE TOTALE · ZÉRO AVIS SUPPRIMÉ</span>
+            <h2 class="section-title" data-i18n-html="roastTitle">Les 1★ &amp; <em>Nos Réponses Sans Filtre</em></h2>
+            <p class="section-lead" data-i18n="roastLead">
+              La plupart des cafés cachent leurs mauvais avis. Chez nous, nos vrais avis 1★ et 2★ Google sont affichés fièrement — accompagnés des réponses sarcastiques (mais fair-play) que chaque barista rêve d'écrire.
+            </p>
+          </div>
+
+          <div class="sarcasm-toggle-box" aria-label="Style de réponse">
+            <span class="kicker" data-i18n="toneLabel">TON DE LA RÉPONSE</span>
+            <div class="tone-switch" role="group" aria-label="Choisir le ton">
+              <button class="tone-btn active" id="toneSarcastic" data-tone="sarcastic" data-i18n="toneSarcasticBtn">Sarcastique &amp; Cash</button>
+              <button class="tone-btn" id="toneCorporate" data-tone="corporate" data-i18n="toneCorporateBtn">Corporate Ennuyeux</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="roast-list" id="negativeReviewsList"></div>
+      </div>
+    </section>
+
+    <!-- Visit, Hours, Map & Functional Reservation Section -->
+    <section class="section section-bordered reveal" id="contact">
+      <div class="container">
+        <div class="section-header editorial-header">
+          <div>
+            <span class="kicker" data-i18n="contactEyebrow">05 / NOUS TROUVER À L'ARIANA</span>
+            <h2 class="section-title" data-i18n-html="contactTitle">Visiter Môme Lounge &amp; <em>Nous Contacter</em></h2>
+          </div>
+          <p class="section-lead" data-i18n="contactLead">
+            Ouvert tous les jours de 08h00 à 23h00 sur la Route X2, Ariana. Passez pour un latte tranquille, réservez votre brunch via WhatsApp ou appelez-nous directement.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Business Info Panel -->
+          <div class="info-panel">
+            <h3 data-i18n="infoTitle">Informations Pratiques</h3>
+
+            <dl class="info-list">
+              <div class="info-row">
+                <dt class="kicker" data-i18n="addrLabel">ADRESSE</dt>
+                <dd>
+                  <p class="info-val" data-i18n="addrVal">Route X2, Ariana, Tunisie</p>
+                  <span class="info-meta" dir="ltr">Plus Code: R5W6+89 Ariana</span>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt class="kicker" data-i18n="phoneLabel">TÉLÉPHONE &amp; WHATSAPP</dt>
+                <dd>
+                  <div class="info-copy-row">
+                    <a href="tel:+21629353370" class="info-val info-link" dir="ltr">+216 29 353 370</a>
+                    <button class="copy-btn" data-copy="+216 29 353 370" data-i18n="copyBtn">Copier</button>
+                    <a href="https://wa.me/21629353370" target="_blank" rel="noopener noreferrer" class="copy-btn copy-btn-accent" data-i18n="whatsappDirect">WhatsApp ↗</a>
+                  </div>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt class="kicker" data-i18n="emailLabel">E-MAIL</dt>
+                <dd>
+                  <div class="info-copy-row">
+                    <a href="mailto:contact@momelounge.tn" class="info-val info-link" dir="ltr">contact@momelounge.tn</a>
+                    <button class="copy-btn" data-copy="contact@momelounge.tn" data-i18n="copyBtn">Copier</button>
+                  </div>
+                  <span class="info-meta" data-i18n="emailNote">Adresse de contact personnalisable pour le propriétaire.</span>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt class="kicker" data-i18n="socialLabel">RÉSEAUX &amp; MAPS</dt>
+                <dd class="social-links">
+                  <a href="https://maps.app.goo.gl/GSgE6oaEJtcznHiy9" target="_blank" rel="noopener noreferrer" class="social-link">Google Maps ↗</a>
+                  <a href="https://www.facebook.com/lamomelounge/" target="_blank" rel="noopener noreferrer" class="social-link">Facebook ↗</a>
+                  <a href="https://www.instagram.com/mome_lounge" target="_blank" rel="noopener noreferrer" class="social-link">Instagram ↗</a>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="hours-box">
+              <div class="hours-header">
+                <span class="kicker" data-i18n="hoursHeader">HORAIRES D'OUVERTURE</span>
+                <span class="kicker accent-text" data-i18n="hoursBadge">7J / 7</span>
+              </div>
+              <ul class="hours-list" id="hoursList">
+                <li data-day="1"><span data-i18n="dayMon">Lundi</span><span dir="ltr">08:00 – 23:00</span></li>
+                <li data-day="2"><span data-i18n="dayTue">Mardi</span><span dir="ltr">08:00 – 23:00</span></li>
+                <li data-day="3"><span data-i18n="dayWed">Mercredi</span><span dir="ltr">08:00 – 23:00</span></li>
+                <li data-day="4"><span data-i18n="dayThu">Jeudi</span><span dir="ltr">08:00 – 23:00</span></li>
+                <li data-day="5"><span data-i18n="dayFri">Vendredi</span><span dir="ltr">08:00 – 23:00</span></li>
+                <li data-day="6"><span data-i18n="daySat">Samedi</span><span dir="ltr">08:00 – 23:00</span></li>
+                <li data-day="0"><span data-i18n="daySun">Dimanche</span><span dir="ltr">08:00 – 23:00</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Booking Form (Real WhatsApp / Email Handoff) + Map -->
+          <div class="contact-right-col">
+            <div class="form-panel">
+              <h3 data-i18n="formTitle">Réserver une Table</h3>
+              <p class="form-sub" data-i18n="formSub">Remplissez vos préférences — votre message de réservation WhatsApp ou e-mail sera préparé instantanément.</p>
+
+              <form id="contactForm" novalidate>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="guestName" data-i18n="fieldName">Nom complet</label>
+                    <input type="text" id="guestName" name="guestName" placeholder="ex. Amine Ben Ali" required />
+                  </div>
+                  <div class="field">
+                    <label for="guestPhone" data-i18n="fieldPhone">Téléphone</label>
+                    <input type="tel" id="guestPhone" name="guestPhone" placeholder="+216 XX XXX XXX" dir="ltr" required />
+                  </div>
+                </div>
+
+                <div class="form-row form-row-3">
+                  <div class="field">
+                    <label for="visitDate" data-i18n="fieldDate">Date</label>
+                    <input type="date" id="visitDate" name="visitDate" required />
+                  </div>
+                  <div class="field">
+                    <label for="visitTime" data-i18n="fieldTime">Heure</label>
+                    <select id="visitTime" name="visitTime">
+                      <option value="09:00">09:00</option>
+                      <option value="10:00">10:00</option>
+                      <option value="11:00" selected>11:00</option>
+                      <option value="12:00">12:00</option>
+                      <option value="13:30">13:30</option>
+                      <option value="16:00">16:00</option>
+                      <option value="18:30">18:30</option>
+                      <option value="20:00">20:00</option>
+                      <option value="21:30">21:30</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="guestCount" data-i18n="fieldGuests">Personnes</label>
+                    <select id="guestCount" name="guestCount">
+                      <option value="1">1</option>
+                      <option value="2" selected>2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="8+">8+</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="seatingZone" data-i18n="fieldZone">Espace souhaité</label>
+                  <select id="seatingZone" name="seatingZone">
+                    <option value="non-smoking" data-i18n="optNonSmoking">Salon Non-Fumeur (Intérieur)</option>
+                    <option value="terrace" data-i18n="optTerrace">Terrasse à Damier (Fumeur)</option>
+                    <option value="quiet" data-i18n="optQuiet">Coin Calme (Travail / Lecture)</option>
+                    <option value="inquiry" data-i18n="optInquiry">Renseignement général</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="guestMessage" data-i18n="fieldMsg">Précisions (optionnel)</label>
+                  <textarea id="guestMessage" name="guestMessage" rows="2" placeholder="ex. Brunch Le Parisien pour 2, anniversaire..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg" style="width:100%;" data-i18n="formSubmit">Préparer la réservation</button>
+                <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+                <!-- Instant Handoff Actions (revealed on valid submit) -->
+                <div class="handoff-box" id="handoffBox" hidden>
+                  <span class="kicker accent-text" data-i18n="handoffTitle">RÉSERVATION PRÊTE À ENVOYER</span>
+                  <p class="handoff-preview" id="handoffPreview"></p>
+                  <div class="handoff-actions">
+                    <a href="#" id="handoffWhatsApp" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="handoffWaBtn">Envoyer sur WhatsApp ↗</a>
+                    <a href="#" id="handoffEmail" class="btn btn-outline btn-sm" data-i18n="handoffMailBtn">Envoyer par E-mail ↗</a>
+                    <button type="button" id="handoffCopy" class="copy-btn" data-i18n="handoffCopyBtn">Copier</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <div class="map-frame">
+              <iframe
+                title="Localisation de Môme Lounge sur Google Maps"
+                src="https://www.google.com/maps?q=M%C3%B4me+Lounge,+X2,+Ariana,+Tunisia&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-main">Môme</span>
+        <span class="brand-sub" data-i18n="footerSub">LOUNGE · ROUTE X2 · ARIANA</span>
+        <p data-i18n="footerTagline">Café de spécialité, brunch parisien et assez d'autodérision pour encadrer nos avis 1 étoile.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#experience" data-i18n="navAtmosphere">L'Ambiance</a>
+        <a href="#menu" data-i18n="navMenu">La Carte</a>
+        <a href="#reviews" data-i18n="navReviews">Vrais Avis</a>
+        <a href="#roast" data-i18n="navRoast">Les 1★</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+
+      <div class="footer-contact">
+        <a href="tel:+21629353370" dir="ltr">+216 29 353 370</a>
+        <a href="mailto:contact@momelounge.tn" dir="ltr">contact@momelounge.tn</a>
+        <a href="https://maps.app.goo.gl/GSgE6oaEJtcznHiy9" target="_blank" rel="noopener noreferrer" data-i18n="footerDirections">Itinéraire Google Maps ↗</a>
+        <span class="footer-copy">© <span id="year"></span> Môme Lounge · <span data-i18n="footerCity">Ariana, Tunisie</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Architectural Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galerie photo" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-bar">
+        <span class="kicker" id="lightboxCounter">01 / 04</span>
+        <div class="lightbox-controls">
+          <button type="button" class="copy-btn" id="lightboxPrev" aria-label="Précédent">←</button>
+          <button type="button" class="copy-btn" id="lightboxNext" aria-label="Suivant">→</button>
+          <button type="button" class="copy-btn copy-btn-accent" id="lightboxClose" data-i18n="lightboxClose">Fermer ✕</button>
+        </div>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Sharp Editorial Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
